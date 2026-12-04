@@ -1,62 +1,76 @@
 # Walmart Sales Dashboard
 
-## Overview
-An interactive retail analytics dashboard built using Python, pandas and Streamlit to explore historical weekly sales, store performance and holiday trends.
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://walmart-sales-dashboard-nrskytkuhtfilz3qbuioct.streamlit.app/)
 
-## Live Application
-[Open the Walmart Sales Dashboard](https://walmart-sales-dashboard-nrskytkuhtfilz3qbuioct.streamlit.app/)
+## Project Overview
+An interactive retail analytics dashboard for exploring historical weekly sales, store performance and holiday trends using Python, pandas and Streamlit.
 
-Upload a compatible Walmart CSV to activate the dashboard.
+## Business Objectives
+Identify high-performing stores, peak sales weeks and differences between holiday and non-holiday sales to support retail performance analysis.
 
-## Demonstrated Results
+## Technology Stack
+| Technology | Purpose |
+|---|---|
+| Python | Application logic |
+| pandas | CSV parsing, validation, filtering, aggregation and export |
+| Streamlit | Dashboard, filters, KPI cards, charts and interactive tables |
+| HTML/CSS | Custom branded header and KPI card styling |
+| GitHub | Source code and documentation |
+| Streamlit Community Cloud | Hosted application |
 
-The supplied dashboard screenshots show the following results for all 45 stores, from 5 February 2010 to 26 October 2012.
+## Dataset and Results
+The demonstrated selection covers 45 stores and 6,435 records from 5 February 2010 to 26 October 2012.
 
 | KPI | Value |
-| --- | ---: |
-| Records | 6,435 |
-| Stores | 45 |
+|---|---:|
 | Total sales | 6,737,218,987.11 |
 | Average sales per store-week | 1,046,964.88 |
+| Number of stores | 45 |
 | Highest-selling store | Store 20 |
 | Store 20 total sales | 301,397,792.46 |
-| Peak sales week | 24 December 2010 |
+| Peak weekly sales date | 24 December 2010 |
 | Peak combined weekly sales | 80,931,415.60 |
 
-Holiday weeks show higher average sales than non-holiday weeks in the demonstrated selection. These observations describe this dataset, not a causal estimate of holiday impact.
+Holiday weeks show higher average sales than non-holiday weeks in the demonstrated selection. This is descriptive, not evidence of a causal holiday effect. Sales units are as provided by the dataset.
 
-## Dashboard Design and Implementation
+## Features and Screenshots
+### 1. CSV Upload and Validation
+Accepts a CSV, trims column names, validates required fields, parses dates and checks numeric values and holiday flags.
 
-- Streamlit: page layout, CSV uploader, sidebar filters, metric cards, line and bar charts, interactive table and download button.
-- pandas: CSV parsing, date conversion, numeric validation, filtering, groupby, sum, mean, unique counts and peak identification.
-- HTML/CSS: branded blue header and custom KPI card styling.
-- Additional displayed dataset fields: Temperature, Fuel_Price, CPI and Unemployment. These are visible in the table but are not used in the current KPI calculations.
+![CSV upload interface](screenshots/upload-interface.png)
 
-## Business Questions
-- Which stores generate the highest total sales?
-- Which weeks have the highest combined sales?
-- How do average holiday and non-holiday sales compare?
+### 2. KPI Cards and Weekly Sales Trend
+Filter by store and date range. Calculate total sales, average sales per store-week row and unique store count. Aggregate weekly sales by date for the line chart.
 
-## Features
-- CSV upload and validation of required fields, dates and numeric values.
-- Store and date-range filters.
-- KPI cards for total sales, average sales per store-week row and number of stores.
-- Weekly sales trend and store-wise sales charts.
-- Holiday versus non-holiday average sales comparison.
-- Automatically generated sales highlights, filtered data table and CSV download.
+![Sales KPIs and trend](screenshots/sales-kpis.png)
 
-## Dataset Format
-Upload a CSV containing these columns:
+### 3. Store Performance
+Group sales by store and display total sales in a bar chart.
 
+![Store comparison](screenshots/store-comparison.png)
+
+### 4. Holiday Analysis
+Compare mean weekly sales grouped by Holiday_Flag.
+
+![Holiday comparison](screenshots/holiday-comparison.png)
+
+### 5. Sales Highlights and Export
+Identify the top store and peak sales week using idxmax. Display filtered records and download them as CSV.
+
+![Sales highlights and table](screenshots/sales-highlights.png)
+
+## Dataset Requirements
 | Column | Description |
-| --- | --- |
+|---|---|
 | Store | Positive integer store identifier |
-| Date | Date in DD-MM-YYYY format |
+| Date | DD-MM-YYYY date |
 | Weekly_Sales | Numeric weekly sales |
-| Holiday_Flag | 0 for non-holiday, 1 for holiday |
+| Holiday_Flag | 0 = non-holiday; 1 = holiday |
+
+Temperature, Fuel_Price, CPI and Unemployment are additional fields visible in the demonstrated dataset, but are not used in current KPI calculations.
 
 ## Workflow
-CSV upload → validation → filtering → aggregation → KPI calculation → charts and insights → export.
+CSV upload → validation → store/date filtering → pandas groupby and aggregation → KPI cards and visualizations → sales highlights → CSV export.
 
 ## Run Locally
 ```bash
@@ -65,13 +79,24 @@ cd walmart-sales-dashboard
 pip install -r requirements.txt
 streamlit run app1.py
 ```
-Upload your own compatible CSV to begin.
+Upload your own compatible CSV file.
 
-## Limitations
-The dashboard performs descriptive historical analysis, not forecasting. Results depend on the uploaded data and selected filters. Average sales assumes one row per store-week; duplicate records should be checked upstream. No fixed business findings are claimed without a specific dataset.
+## Repository Structure
+```text
+walmart-sales-dashboard/
+├── app1.py
+├── requirements.txt
+├── README.md
+└── screenshots/
+    ├── upload-interface.png
+    ├── sales-kpis.png
+    ├── store-comparison.png
+    ├── holiday-comparison.png
+    └── sales-highlights.png
+```
 
-## Future Improvements
-Add year-over-year comparisons, duplicate checks, screenshots and additional retail KPIs.
+## Limitations and Future Improvements
+This is descriptive historical analytics, not a forecasting model. Results depend on the uploaded data and selected filters. Check duplicate store-week rows before analysis. Future improvements include year-over-year comparisons, duplicate detection and additional retail KPIs.
 
 ## Author
 Mahesh S
