@@ -33,31 +33,27 @@ The demonstrated selection covers 45 stores and 6,435 records from 5 February 20
 
 Holiday weeks show higher average sales than non-holiday weeks in the demonstrated selection. This is descriptive, not evidence of a causal holiday effect. Sales units are as provided by the dataset.
 
-## Features and Screenshots
-### 1. CSV Upload and Validation
-Accepts a CSV, trims column names, validates required fields, parses dates and checks numeric values and holiday flags.
+## 📸 Project Screenshots
 
-![CSV upload interface](screenshots/upload-interface.png)
+### 1. Dashboard Interface
 
-### 2. KPI Cards and Weekly Sales Trend
-Filter by store and date range. Calculate total sales, average sales per store-week row and unique store count. Aggregate weekly sales by date for the line chart.
+![Dashboard Interface](Screenshot%202026-12-04%20110410.png)
 
-![Sales KPIs and trend](screenshots/sales-kpis.png)
+### 2. Sales KPIs and Weekly Trends
 
-### 3. Store Performance
-Group sales by store and display total sales in a bar chart.
+![Sales KPIs](Screenshot%202026-12-04%20110457.png)
 
-![Store comparison](screenshots/store-comparison.png)
+### 3. Store-wise Sales Performance
 
-### 4. Holiday Analysis
-Compare mean weekly sales grouped by Holiday_Flag.
+![Store Performance](Screenshot%202026-12-04%20110508.png)
 
-![Holiday comparison](screenshots/holiday-comparison.png)
+### 4. Holiday vs Non-Holiday Sales
 
-### 5. Sales Highlights and Export
-Identify the top store and peak sales week using idxmax. Display filtered records and download them as CSV.
+![Holiday Analysis](Screenshot%202026-12-04%20110523.png)
 
-![Sales highlights and table](screenshots/sales-highlights.png)
+### 5. Sales Highlights and Data Export
+
+![Sales Highlights](Screenshot%202026-12-04%20110535.png)
 
 ## Dataset Requirements
 | Column | Description |
