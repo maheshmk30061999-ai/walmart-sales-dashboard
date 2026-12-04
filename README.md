@@ -33,6 +33,14 @@ The demonstrated selection covers 45 stores and 6,435 records from 5 February 20
 
 Holiday weeks show higher average sales than non-holiday weeks in the demonstrated selection. This is descriptive, not evidence of a causal holiday effect. Sales units are as provided by the dataset.
 
+## Key Features
+- CSV upload with required-column, date and numeric validation.
+- Interactive store and date-range filters.
+- Dynamic KPI cards, weekly sales trends and store comparisons.
+- Holiday versus non-holiday average sales analysis.
+- Automatic identification of the highest-selling store and peak sales week.
+- Interactive sales table and filtered CSV export.
+
 ## 📸 Project Screenshots
 
 ### 1. Dashboard Interface
@@ -83,12 +91,11 @@ walmart-sales-dashboard/
 ├── app1.py
 ├── requirements.txt
 ├── README.md
-└── screenshots/
-    ├── upload-interface.png
-    ├── sales-kpis.png
-    ├── store-comparison.png
-    ├── holiday-comparison.png
-    └── sales-highlights.png
+├── Screenshot 2026-12-04 110410.png
+├── Screenshot 2026-12-04 110457.png
+├── Screenshot 2026-12-04 110508.png
+├── Screenshot 2026-12-04 110523.png
+└── Screenshot 2026-12-04 110535.png
 ```
 
 ## Limitations and Future Improvements
