@@ -3,6 +3,35 @@
 ## Overview
 An interactive retail analytics dashboard built using Python, pandas and Streamlit to explore historical weekly sales, store performance and holiday trends.
 
+## Live Application
+[Open the Walmart Sales Dashboard](https://walmart-sales-dashboard-nrskytkuhtfilz3qbuioct.streamlit.app/)
+
+Upload a compatible Walmart CSV to activate the dashboard.
+
+## Demonstrated Results
+
+The supplied dashboard screenshots show the following results for all 45 stores, from 5 February 2010 to 26 October 2012.
+
+| KPI | Value |
+| --- | ---: |
+| Records | 6,435 |
+| Stores | 45 |
+| Total sales | 6,737,218,987.11 |
+| Average sales per store-week | 1,046,964.88 |
+| Highest-selling store | Store 20 |
+| Store 20 total sales | 301,397,792.46 |
+| Peak sales week | 24 December 2010 |
+| Peak combined weekly sales | 80,931,415.60 |
+
+Holiday weeks show higher average sales than non-holiday weeks in the demonstrated selection. These observations describe this dataset, not a causal estimate of holiday impact.
+
+## Dashboard Design and Implementation
+
+- Streamlit: page layout, CSV uploader, sidebar filters, metric cards, line and bar charts, interactive table and download button.
+- pandas: CSV parsing, date conversion, numeric validation, filtering, groupby, sum, mean, unique counts and peak identification.
+- HTML/CSS: branded blue header and custom KPI card styling.
+- Additional displayed dataset fields: Temperature, Fuel_Price, CPI and Unemployment. These are visible in the table but are not used in the current KPI calculations.
+
 ## Business Questions
 - Which stores generate the highest total sales?
 - Which weeks have the highest combined sales?
