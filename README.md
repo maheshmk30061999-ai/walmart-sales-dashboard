@@ -2,6 +2,8 @@
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://walmart-sales-dashboard-nrskytkuhtfilz3qbuioct.streamlit.app/)
 
+![Store and holiday comparison from the original dataset](dashboard_evidence.png)
+
 ## Project Overview
 An interactive retail analytics dashboard for exploring historical weekly sales, store performance and holiday trends using Python, pandas and Streamlit.
 
@@ -32,6 +34,12 @@ The demonstrated selection covers 45 stores and 6,435 records from 5 February 20
 | Peak combined weekly sales | 80,931,415.60 |
 
 Holiday weeks show higher average sales than non-holiday weeks in the demonstrated selection. This is descriptive, not evidence of a causal holiday effect. Sales units are as provided by the dataset.
+
+## Reproduced analytics evidence
+
+The original 6,435-row CSV was independently checked: 45 stores, total sales 6,737,218,987.11, no duplicate store-week keys, Store 20 leads, and 24 December 2010 is the peak combined week. Holiday average sales were 1,122,887.89 vs 1,041,256.38 on non-holiday weeks (+7.84%). This is a descriptive comparison, not causation.
+
+Run [validate_kpis.py](validate_kpis.py) with your own original CSV: `pip install pandas matplotlib` then `python validate_kpis.py "Walmart (1).csv"`. This recreates the evidence chart; the deployed app remains unchanged.
 
 ## Key Features
 - CSV upload with required-column, date and numeric validation.
