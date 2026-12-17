@@ -41,6 +41,10 @@ The original 6,435-row CSV was independently checked: 45 stores, total sales 6,7
 
 Run [validate_kpis.py](validate_kpis.py) with your own original CSV: `pip install pandas matplotlib` then `python validate_kpis.py "Walmart (1).csv"`. This recreates the evidence chart; the deployed app remains unchanged.
 
+## Runtime verification — 17 Dec 2026
+
+A live smoke test used four synthetic store-week records covering two stores and two dates. The app accepted the CSV and returned the expected total sales (7,000), average per store-week (1,750), two stores, leading store (Store 2, 4,500), and peak week (12 Feb 2010, 4,000). Charts and the filtered export control rendered. This confirms the tested workflow, not exhaustive input or export testing.
+
 ## Key Features
 - CSV upload with required-column, date and numeric validation.
 - Interactive store and date-range filters.
